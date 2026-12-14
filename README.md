@@ -4,7 +4,6 @@
   <img src="https://img.shields.io/badge/MCU-ESP32-blue" alt="ESP32">
   <img src="https://img.shields.io/badge/Energy%20harvesting-TENG-green" alt="TENG">
   <img src="https://img.shields.io/badge/Status-Prototype-lightgrey" alt="Prototype">
-  <img src="https://img.shields.io/badge/Visibility-Private-red" alt="Private">
 </p>
 
 ## Overview
@@ -59,8 +58,8 @@ Tested on a breadboard prototype, with the TENG built from conductive layers to 
 ## Future scope
 Multiple pressure sensors for pressure mapping, machine learning for gait abnormality detection, supercapacitor storage and better power management, richer sensing (LiDAR, ultrasonic arrays, vision), a smartphone app over the ESP32 wireless interface, and full integration into footwear.
 
-## Why this repository is private
-The design is being considered for patent protection, so the repository is kept private until that is decided. It currently documents the project; firmware will be added once the sketch is cleaned up.
+## Status
+This repository documents the project. Firmware will be added once the sketch is cleaned up.
 
 ## Team
 Harani S, Shreyaa A Bhargava and Vikashni V S.
